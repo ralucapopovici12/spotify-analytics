@@ -43,7 +43,7 @@ public class Track implements Persistable<String> {
     @Column("energy")
     private BigDecimal energy;
 
-    @Column("key") // Recomandat în query-uri ca "key"
+    @Column("key")
     private Integer key;
 
     @Column("loudness")
